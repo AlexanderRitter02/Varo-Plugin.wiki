@@ -19,6 +19,22 @@ ID of the Discord Channel where deaths, coordinates and other Varo related messa
 ```yaml
 discord-id: 498457217754857482
 ```
+---
+### `sessions`
+- #### `length`
+  Length of a session in **seconds**.
+- #### `per-week`
+  Maximum sessions that can played in a week.
+- #### `day-limit`
+  Limit sessions that are allowed per day. If this is set to `0`, this settings is ignored.
+
+#### Default
+```yaml
+sessions:
+  length: 900
+  per-week: 15
+  day-limit: 4
+```
 
 ---
 ### `border`
@@ -46,6 +62,48 @@ border:
   shrink-time: 672
   radius: 5000
   end-radius: 250
+```
+
+---
+### `start_protection`
+The amount of time players do not take damage after the Varo started (in seconds).  
+Disable by setting to `0`.
+
+#### Default
+```yaml
+start_protection: 60
+```
+
+---
+### `login_protection`
+How long a player can't move and doesn't take damage after he joins the server at any time  (in seconds).  
+Disable by setting to `0`.
+
+#### Default
+```yaml
+login_protection: 5
+```
+
+---
+### `min_logout_distance`
+If an enemy player is within this distance, your session is extended by 10 seconds and you get warned.
+If outside the distance, you get kicked normally.
+
+#### Default
+```yaml
+min_logout_distance: 30
+```
+
+---
+### `coord-post`
+Specify the time at which player coordinates get posted automagically.  
+It is a list in the following format: `Day, Hour`.
+
+#### Example
+```yaml
+coord-post:
+- Wednesday, 20
+- Friday, 18
 ```
 
 ---
