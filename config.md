@@ -1,5 +1,26 @@
-### Table of Contents
+# Table of Contents
 
+* [`varoworld`](#varoworld)
+* [`discord-id`](#discord-id)
+* [**`sessions`**](#sessions)
+  * [`length`](#length)
+  * [`per-week`](#per-week)
+  * [`day-limit`](#day-limit)
+* [`start_protection`](#start_protection)
+* [`login_protection`](#login_protection)
+* [`min_logout_distance`](#min_logout_distance)
+* [`coord-post`](#coord-post)
+* [**`border`**](#border)
+  * [`mode`](#mode)
+  * [`shrink-time`](#shrink-time)
+  * [`radius`](#radius)
+  * [`end-radius`](#end-radius)
+* [**`spectating`**](#spectating)
+  * [`enabled`](#enabled)
+  * [`only-while-team-online`](#only-while-team-online)
+* [**`friendlyfire`**](#friendlyfire)
+  * [`enabled`](#enabled-1)
+  * [`allow-boost`](#allow-boost)
 
 # Descriptions
 
@@ -109,6 +130,8 @@ coord-post:
 ---
 ### `name`
 Describe
+- #### enabled
+- #### enabled
 
 #### Default
 ```yaml
