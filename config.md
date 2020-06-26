@@ -1,15 +1,15 @@
 # Table of Contents
 
-* [`varoworld`](#varoworld)
-* [`discord-id`](#discord-id)
+* [**`varoworld`**](#varoworld)
+* [**`discord-id`**](#discord-id)
 * [**`sessions`**](#sessions)
   * [`length`](#length)
   * [`per-week`](#per-week)
   * [`day-limit`](#day-limit)
-* [`start_protection`](#start_protection)
-* [`login_protection`](#login_protection)
-* [`min_logout_distance`](#min_logout_distance)
-* [`coord-post`](#coord-post)
+* [**`start_protection`**](#start_protection)
+* [**`login_protection`**](#login_protection)
+* [**`min_logout_distance`**](#min_logout_distance)
+* [**`coord-post`**](#coord-post)
 * [**`border`**](#border)
   * [`mode`](#mode)
   * [`shrink-time`](#shrink-time)
@@ -128,10 +128,50 @@ coord-post:
 ```
 
 ---
+### `spectating`
+Everything related to players being able to spectate after they are dead.
+
+- #### `enabled`
+  Whether spectating is enabled.
+
+- #### `only-while-team-online`
+  If enabled, spectators won't be able to join the server or will be kicked if **no team member is online**.  
+  This only applies if the team still contains living players.  
+
+  The option was introduced to prevent spectators helping their team by for example staying afk on the server to make crops grow / furnances smelt.
+
+#### Default
+```yaml
+spectating:
+  enabled: true
+  only-whil-team-online: true
+```
+
+---
+### `friendlyfire`
+Whether players in the same team can harm each other.
+
+- #### `enabled`
+  Friendlyfire is enabled, you can harm team members.
+
+- #### `allow-boost`
+  A common pvp tactic is hitting yourself or teammates to knock them closer to the enemy. This is called "boosting".  
+
+  **Enabling `allow-boost` allows friendlyfire in the following circumstances:**
+  1. You can hit yourself (e.g. with a bow)  
+  2. You can punch your friend if it does less or equal to *1.5 attack damage*. (e.g. bare hand or items)  
+  3. (1) and (2) only applies if you won't kill the person  
+
+#### Default
+```yaml
+friendlyfire:
+  enabled: false
+  allow-boost: true
+```
+
+---
 ### `name`
 Describe
-- #### enabled
-- #### enabled
 
 #### Default
 ```yaml
